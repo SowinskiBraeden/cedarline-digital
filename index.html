@@ -5,27 +5,31 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta
       name="description"
-      content="Cedarline Digital is an independent software company in British Columbia, Canada, building and maintaining a small set of web and mobile projects."
+      content="cedarline.digital is an independent web and infrastructure company in British Columbia, Canada. It owns and operates reforgermods.net and myboker.org."
     >
-    <title>Cedarline Digital</title>
+    <title>cedarline.digital</title>
     <link rel="canonical" href="https://cedarline.digital/">
-    <meta property="og:title" content="Cedarline Digital">
+    <meta property="og:title" content="cedarline.digital">
     <meta
       property="og:description"
-      content="An independent software company in British Columbia, Canada."
+      content="An independent web and infrastructure company in British Columbia, Canada."
     >
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://cedarline.digital/">
-    <meta property="og:site_name" content="Cedarline Digital">
+    <meta property="og:site_name" content="cedarline.digital">
     <meta name="twitter:card" content="summary">
+    <link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+    <link rel="preload" href="/assets/fonts/jetbrains-mono-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="styles.css">
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
         "@type": "Organization",
-        "name": "Cedarline Digital",
+        "name": "cedarline.digital",
+        "alternateName": "Cedarline Digital",
         "url": "https://cedarline.digital/",
         "email": "hello@cedarline.digital",
+        "logo": "https://cedarline.digital/assets/logo.svg",
         "address": {
           "@type": "PostalAddress",
           "addressRegion": "British Columbia",
@@ -37,80 +41,191 @@
   <body>
     <div class="page">
       <header class="header">
-        <a class="brand" href="/">Cedarline <span>Digital</span></a>
+        <a class="brand" href="/" aria-label="cedarline.digital home"><svg class="brand-mark" viewBox="0 0 50 40" aria-hidden="true" fill="currentColor"><path d="M20 0H50V8.5H20A11.5 11.5 0 0 0 20 31.5H37L43.5 40H20A20 20 0 0 1 20 0Z"/><path d="M19.5 15.75H50V24.25H19.5A2 2 0 0 1 17.5 22.25V17.75A2 2 0 0 1 19.5 15.75Z"/></svg><span class="brand-divider" aria-hidden="true"></span><span class="brand-name">cedarline<span class="brand-dot">.</span><span class="brand-tld">digital</span></span></a>
         <nav class="nav" aria-label="Primary">
-          <a href="/privacy">Privacy</a>
-          <a href="/terms">Terms</a>
-          <a href="/support">Support</a>
+          <a href="/#projects">projects</a>
+          <a href="/#company">company</a>
+          <a href="/support">support</a>
+          <a class="nav-cta" href="mailto:hello@cedarline.digital">get in touch</a>
         </nav>
       </header>
 
       <main>
-        <section class="hero">
-          <p class="eyebrow">British Columbia, Canada</p>
-          <h1>Independent software,<br>built to stay.</h1>
-          <p class="subtitle">
-            Cedarline Digital is a small software company that builds and maintains
-            its own web and mobile projects, along with the policies and support
-            behind them.
-          </p>
+        <section class="hero hero-home">
+          <div class="hero-inner">
+            <p class="eyebrow">web platforms / infrastructure / public apis</p>
+            <h1>Web and infrastructure.<br>Built to stay.<span class="cursor" aria-hidden="true"></span></h1>
+            <p class="subtitle">
+              cedarline.digital is an independent company in British Columbia that
+              builds and runs its own web platforms, along with the data pipelines,
+              APIs, and servers behind them.
+            </p>
+            <div class="actions">
+              <a class="button" href="#projects">explore projects</a>
+              <a class="button button-ghost" href="mailto:hello@cedarline.digital?subject=Hello%20cedarline.digital">get in touch</a>
+            </div>
+          </div>
         </section>
 
-        <section class="section" aria-labelledby="projects">
-          <h2 id="projects">Projects</h2>
-          <p class="section-note">Products developed and operated under Cedarline Digital.</p>
-          <div class="cards">
-            <article class="card">
-              <h3>myboker.org</h3>
-              <p>Buy-ins, cashouts, standings, and settlement history for private poker groups.</p>
-              <p class="card-links">
-                <a href="https://myboker.org" target="_blank" rel="noopener noreferrer">Visit</a>
-                <a href="https://myboker.org/privacy" target="_blank" rel="noopener noreferrer">Privacy</a>
-                <a href="https://myboker.org/terms" target="_blank" rel="noopener noreferrer">Terms</a>
-                <a href="https://myboker.org/support" target="_blank" rel="noopener noreferrer">Support</a>
-              </p>
+        <section class="section section-alt" aria-labelledby="work">
+          <div class="section-head">
+            <p class="label">01 / what we do</p>
+            <h2 id="work">Every layer, in-house.</h2>
+            <p class="section-note">From the front end to the servers, nothing is handed off.</p>
+          </div>
+          <div class="pillars">
+            <article>
+              <h3>Web platforms</h3>
+              <p>Fast, focused web applications designed, built, and shipped under our own name.</p>
             </article>
-            <article class="card">
-              <h3>reforgermods.net</h3>
-              <p>A live server browser, mod index, and public API for Arma Reforger.</p>
-              <p class="card-links">
-                <a href="https://reforgermods.net" target="_blank" rel="noopener noreferrer">Visit</a>
-                <a href="https://reforgermods.net/privacy" target="_blank" rel="noopener noreferrer">Privacy</a>
-                <a href="https://reforgermods.net/terms" target="_blank" rel="noopener noreferrer">Terms</a>
-              </p>
+            <article>
+              <h3>Data pipelines &amp; APIs</h3>
+              <p>Continuous collection and aggregation, served through public APIs other developers build on.</p>
+            </article>
+            <article>
+              <h3>Infrastructure</h3>
+              <p>Servers, databases, caching, and deployment run directly rather than outsourced.</p>
+            </article>
+            <article>
+              <h3>Monitoring &amp; reliability</h3>
+              <p>Public status reporting, rate limiting, and fixes from the people who built it.</p>
             </article>
           </div>
         </section>
 
-        <section class="section" aria-labelledby="company">
-          <h2 id="company">The company</h2>
-          <p class="section-note">
-            Privately held and self-funded. Every project is run in-house, from the
-            first commit to the support inbox.
+        <section class="section" id="projects" aria-labelledby="projects-title">
+          <div class="section-head">
+            <p class="label">02 / projects</p>
+            <h2 id="projects-title">Owned and operated.</h2>
+            <p class="section-note">Products built and run by cedarline.digital.</p>
+          </div>
+
+          <article class="product">
+            <div class="product-body">
+              <p class="tag">flagship / api data aggregation</p>
+              <h3>reforgermods.net</h3>
+              <p>
+                The live server browser, mod index, and free public API for Arma
+                Reforger. Players use it to find servers, and community tools and
+                server operators build on its API.
+              </p>
+              <dl class="stats">
+                <div>
+                  <dt>API requests / min</dt>
+                  <dd>300+</dd>
+                </div>
+                <div>
+                  <dt>median response</dt>
+                  <dd>&lt;200<small>ms</small></dd>
+                </div>
+                <div>
+                  <dt>in production since</dt>
+                  <dd>2024</dd>
+                </div>
+              </dl>
+              <p class="stats-note">Live figures from the public reforgermods.net status API, November 2026.</p>
+              <div class="actions">
+                <a class="button" href="https://reforgermods.net" target="_blank" rel="noopener noreferrer">visit reforgermods.net</a>
+                <span class="product-links">
+                  <a href="https://reforgermods.net/status/" target="_blank" rel="noopener noreferrer">status</a>
+                  <a href="https://reforgermods.net/privacy" target="_blank" rel="noopener noreferrer">privacy</a>
+                  <a href="https://reforgermods.net/terms" target="_blank" rel="noopener noreferrer">terms</a>
+                </span>
+              </div>
+            </div>
+            <a class="product-shot" href="https://reforgermods.net" target="_blank" rel="noopener noreferrer" tabindex="-1">
+              <img src="assets/screens/reforgermods.webp" width="1200" height="750" alt="The reforgermods.net homepage, showing the server browser intro and an example API response">
+            </a>
+          </article>
+
+          <article class="product product-flip">
+            <div class="product-body">
+              <p class="tag">web app</p>
+              <h3>myboker.org</h3>
+              <p>
+                Poker night tracking for private groups. Buy-ins, cashouts, standings,
+                and settlement history, so nobody has to keep the ledger in their head.
+              </p>
+              <ul class="product-points">
+                <li>buy-ins &amp; cashouts</li>
+                <li>group standings</li>
+                <li>settlement history</li>
+              </ul>
+              <div class="actions">
+                <a class="button" href="https://myboker.org" target="_blank" rel="noopener noreferrer">visit myboker.org</a>
+                <span class="product-links">
+                  <a href="https://myboker.org/privacy" target="_blank" rel="noopener noreferrer">privacy</a>
+                  <a href="https://myboker.org/terms" target="_blank" rel="noopener noreferrer">terms</a>
+                  <a href="https://myboker.org/support" target="_blank" rel="noopener noreferrer">support</a>
+                </span>
+              </div>
+            </div>
+            <a class="product-shot" href="https://myboker.org" target="_blank" rel="noopener noreferrer" tabindex="-1">
+              <img src="assets/screens/myboker.webp" width="1200" height="750" alt="The myboker.org homepage, showing an example poker session ledger">
+            </a>
+          </article>
+        </section>
+
+        <section class="section section-alt custom-work" id="custom-work" aria-labelledby="custom-work-title">
+          <div class="section-head">
+            <p class="label">03 / custom work</p>
+            <h2 id="custom-work-title">Selectively, we build for others.</h2>
+          </div>
+          <p class="custom-work-body">
+            The same stack and the same care behind reforgermods.net, applied to your
+            business. When a project is the right fit, cedarline.digital designs,
+            builds, and runs it end to end.
           </p>
-          <dl class="facts">
+          <p class="custom-work-areas">
+            <span>web platforms</span><span>internal tools</span><span>APIs &amp; integrations</span><span>hosting &amp; devops</span>
+          </p>
+          <a class="button button-ghost" href="mailto:hello@cedarline.digital?subject=Project%20inquiry">discuss a project</a>
+        </section>
+
+        <section class="section" id="company" aria-labelledby="company-title">
+          <div class="split">
             <div>
-              <dt>Based in</dt>
-              <dd>British Columbia, Canada</dd>
+              <p class="label">04 / company</p>
+              <h2 id="company-title">Privately held.<br>Self-funded.</h2>
             </div>
             <div>
-              <dt>Focus</dt>
-              <dd>Web &amp; mobile software</dd>
+              <p class="lead">
+                cedarline.digital answers to its users, not investors. The portfolio
+                stays small on purpose so every product gets maintained properly,
+                for the long haul.
+              </p>
+              <dl class="facts">
+                <div>
+                  <dt>based in</dt>
+                  <dd>British Columbia, Canada</dd>
+                </div>
+                <div>
+                  <dt>focus</dt>
+                  <dd>Web &amp; infrastructure</dd>
+                </div>
+                <div>
+                  <dt>contact</dt>
+                  <dd><a href="mailto:hello@cedarline.digital">hello@cedarline.digital</a></dd>
+                </div>
+              </dl>
             </div>
-            <div>
-              <dt>Contact</dt>
-              <dd><a href="mailto:hello@cedarline.digital">hello@cedarline.digital</a></dd>
-            </div>
-          </dl>
+          </div>
+        </section>
+
+        <section class="section section-alt cta" aria-labelledby="cta-title">
+          <p class="label">05 / contact</p>
+          <h2 id="cta-title">Questions about one of our projects?</h2>
+          <p>Partnerships, support, or just saying hello, it all lands in the same inbox.</p>
+          <a class="button" href="mailto:hello@cedarline.digital?subject=Hello%20cedarline.digital">hello@cedarline.digital</a>
         </section>
       </main>
 
       <footer class="footer">
-        <span>&copy; <span data-year>2026</span> Cedarline Digital</span>
+        <span>&copy; <span data-year>2026</span> cedarline.digital. All rights reserved. <span class="credit">Map data &copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap</a> contributors.</span></span>
         <nav class="footer-links" aria-label="Legal">
-          <a href="/privacy">Privacy</a>
-          <a href="/terms">Terms</a>
-          <a href="/support">Support</a>
+          <a href="/privacy">privacy</a>
+          <a href="/terms">terms</a>
+          <a href="/support">support</a>
         </nav>
       </footer>
     </div>
